@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Build outputs
+web/dist/
+web/dist-ssr/
+build/
+traces/
+.trace
+.coverage*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Sui
+.sui/
+
+# Package locks (optional - some teams prefer to commit these)
+# package-lock.json
+# yarn.lock
