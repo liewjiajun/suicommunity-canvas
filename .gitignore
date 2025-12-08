@@ -1,10 +1,7 @@
 # Dependencies
 node_modules/
-web/node_modules/
 
 # Build outputs
-web/dist/
-web/dist-ssr/
 dist/
 dist-ssr/
 build/
