@@ -36,3 +36,6 @@ The app is configured to connect to Sui Mainnet by default:
 
 Configuration is in `src/main.tsx`.
 
+
+
+
